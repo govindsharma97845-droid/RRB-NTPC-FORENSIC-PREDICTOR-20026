@@ -5,9 +5,9 @@
 | 2016 CEN 03/2015 CBT-1 | 71 shifts | 49+ distinct archive leads; 1 PDF opened/inspected; actual retrieved coverage not established | Continue briefly; do not block analysis |
 | CEN 01/2019 CBT-1 (2020–21) | 133 shifts | QMaths claims Hindi set for 133; two legacy bulk Drive links identified; no PDF bytes retrieved | Keep bulk links as leads; proceed with available sources |
 | CEN 05/2024 CBT-1 (June 2025) | Full shift universe to be normalized | Multiple Hindi-first archives identified; 5 Jun Shift 1 has 100 topic rows; 6 Jun Shift 1 identified and sampled; 47-paper archive index claim; no local PDF binaries | Continue shift extraction and build shift-level comparisons |
-| Question extraction | Question-level database | 100 topic-classified rows entered for 5 Jun 2025 Shift 1; 6 Jun Shift 1 sample topics identified, full extraction pending | Extend to other accessible shifts |
-| Topic taxonomy | Maths / Reasoning / GA | Initial normalized taxonomy committed | Ready for extraction |
-| Frequency analysis | Cycle/shift-normalized | One shift descriptive counts computed; no cross-cycle frequency claimed | Aggregate after more shifts |
+| Question extraction | Question-level database | 100 rows for 5 Jun 2025 Shift 1; repaired CSV column alignment; all 100 printed answer-key option numbers normalized; source provenance restored | Extend full stems/options and Hindi text; extract more shifts |
+| Topic taxonomy | Maths / Reasoning / GA | Initial normalized taxonomy committed; all 100 questions have subject/topic/subtopic labels | Review fine-grained subtopics as more shifts are added |
+| Frequency analysis | Cycle/shift-normalized | One-shift descriptive counts computed; topic repetitions identified as same-topic candidates only, not duplicates | Aggregate after more shifts and exact-stem comparison |
 | Backtesting | Chronological | Methodology committed; no valid test set yet | Execute after extraction |
 | Dec 2026 prediction | Evidence-weighted report | Not yet generated | Do not create unsupported predictions |
 
@@ -27,3 +27,10 @@
 
 ## Immediate next action
 Continue locating accessible question text/PDF bytes from the existing archives. When one usable full shift is accessible, extract it into the question-bank schema and build a small validated sample rather than waiting for full-cycle coverage.
+
+## Phase 3 audit update (2026-12-14)
+- Fixed a one-column CSV alignment defect in `data/question_bank_2025_06_05_s1.csv`; restored source URL/type/status to their correct schema columns across all 100 rows.
+- Moved printed answer-key option numbers from notes into `correct_answer` for all 100 rows. These are source-key entries, not independently re-solved answers.
+- Added `research/phase3_question_bank_quality_audit.md` with data-quality findings and extraction rules.
+- Still missing: full question wording, all four option texts, Hindi transcription, additional complete shifts, 2016/2020–21 question extraction, and stem-level duplicate adjudication.
+- Phase 3 remains PARTIALLY COMPLETE; do not mark complete based on topic labels alone.
