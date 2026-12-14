@@ -6,9 +6,9 @@ RRB NTPC Graduate CBT-1 Research and Prediction Project
 - 2016 CEN 03/2015: 49+ archive leads catalogued; one PDF inspected; retrieved coverage unknown.
 - 2020–21 CEN 01/2019: archive claims 133 Hindi shift sets; links are leads only, no PDF bytes retrieved.
 - 2025 CEN 05/2024: multiple archives identified. A 47-paper archive claim is not an inspected-paper count.
-- 5 June 2025 9:00 AM: existing CSV Q1 (Paika Rebellion) matches the time-specific 9:00 AM paper index; 100 topic-label rows, not full stems/options.
-- 5 June 12:45 PM and 4:30 PM are separate papers and must not be merged into that CSV.
-- A conflicting generic 5 June Shift 1 page has a sphere Q1; quarantined pending session identity resolution.
+- 5 June 2025 9:00 AM: existing CSV Q1–Q5 fingerprint matches an explicit-time Edurev paper; 100 topic-label rows, not full stems/options.
+- 5 June 12:45 PM full indexed paper located; 4:30 PM candidate-response PDF opened. Both are separate papers and still need structured extraction.
+- The 9:00 AM mapping is now independently corroborated by an explicit-time Edurev paper matching Q1–Q5. The generic Viijeta Shift 1 page has a different sphere Q1 and remains quarantined.
 - 6 June 2025 Shift 1: 100 answer keys and subject labels (GA40/R32/M28), 98 text stems/options, 80 topics; Q24/Q63 figures missing. Key is third-party-labelled RRB official, not independently cross-checked.
 - Phase 3 remains INCOMPLETE. See research/phase3_question_bank_quality_audit.md and research/progress_tracker.md.
 
