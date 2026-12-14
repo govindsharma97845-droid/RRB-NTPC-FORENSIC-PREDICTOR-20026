@@ -66,3 +66,30 @@ PDF: https://rank.qmaths.in/pdfs/rrb-ntpc-graduate-2025/cbt1/sections/v1/RRB-NTP
 
 ### Archive scale
 - airGurukul's 2025 cycle index claims 47 papers, each with a free PDF and answer key, and says its complete solved eBook has Hindi and English solutions. This is an archive count, not a count of papers already extracted into this repository.
+
+## Time-specific session identity reconciliation — 5 June 2025
+The date has three separate Graduate CBT-1 sessions. Do not use a generic Shift 1 label without checking actual session time.
+
+| Session | Time | Indexed paper fingerprint | Repository treatment |
+|---|---|---|---|
+| 5 Jun 2025 | 9:00–10:30 AM | Q1 asks year Bakshi Jagabandhu led Paika Rebellion | Existing CSV Q1 matches; provisionally mapped to 9:00 AM |
+| 5 Jun 2025 | 12:45–2:15 PM | Q1 asks India's World Para Athletics Grand Prix 2025 medal total; Q2 marked-price desk | Separate paper; do not merge |
+| 5 Jun 2025 | 4:30–6:00 PM | Q1 is conditional number-symbol coding | Separate paper; do not merge |
+
+Time-specific sources:
+- 9:00 AM: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-0900
+- 12:45 PM: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-1245
+- 4:30 PM: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-1630
+
+### Conflicting generic label
+A Viijeta page titled 5 Jun 2025 Shift 1 begins with a sphere surface-area question, unlike the time-specific 9:00 AM Paika paper. The existing CSV Q1 matches the latter. Quarantine the Viijeta page until its actual session identity is established: https://viijeta.com/previous-year-question-paper/rrb/rrb-ntpc-graduate/cbt-1-5-june-2025-shift-1
+
+Direct opening of the time-specific pages was blocked in this pass. Search-indexed excerpts are leads, not locally downloaded PDFs or full independent inspections.
+
+### Indexed fingerprints
+- 9:00 AM: Paika Rebellion year.
+- 12:45 PM: medal total at World Para Athletics Grand Prix 2025; marked price ₹7,725 with 25% markup and 4% discount; relative-speed cab problem.
+- 4:30 PM: conditional number-symbol code table.
+
+### Archive count caveat
+The 47-paper figure is an archive's claimed collection size, not the project's inspected-paper count. Do not report it as retrieved coverage.
