@@ -5,7 +5,7 @@
 | 2016 CEN 03/2015 CBT-1 | 71 shifts | 49+ distinct archive leads; 1 PDF opened/inspected; actual retrieved coverage not established | Continue briefly; do not block analysis |
 | CEN 01/2019 CBT-1 (2020–21) | 133 shifts | QMaths claims Hindi set for 133; two legacy bulk Drive links identified; no PDF bytes retrieved | Keep bulk links as leads; proceed with available sources |
 | CEN 05/2024 CBT-1 (June 2025) | Full shift universe to be normalized | Multiple Hindi-first archives identified; 5 Jun Shift 1 has 100 topic rows; 6 Jun Shift 1 identified and sampled; 47-paper archive index claim; no local PDF binaries | Continue shift extraction and build shift-level comparisons |
-| Question extraction | Question-level database | 5 Jun 2025 S1: 100 topic-label rows, CSV repaired, key option numbers captured. 6 Jun 2025 S1: 100 answer-key rows; 94 complete stems + four options; 77 topic labels; Q24/Q63 figure images and Q53–Q56 stems/options pending | 30 stems/options, Hindi transcription, older cycles and duplicate audit remain pending |
+| Question extraction | Question-level database | 5 Jun 2025 S1: 100 topic-label rows, CSV repaired, key option numbers captured. 6 Jun 2025 S1: 100 answer-key rows; 98 complete stems + four options; 77 topic labels; Q24/Q63 figure images pending | 30 stems/options, Hindi transcription, older cycles and duplicate audit remain pending |
 | Topic taxonomy | Maths / Reasoning / GA | Initial normalized taxonomy committed; all 100 questions have subject/topic/subtopic labels | Review fine-grained subtopics as more shifts are added |
 | Frequency analysis | Cycle/shift-normalized | One-shift descriptive counts computed; topic repetitions identified as same-topic candidates only, not duplicates | Aggregate after more shifts and exact-stem comparison |
 | Backtesting | Chronological | Methodology committed; no valid test set yet | Execute after extraction |
@@ -37,7 +37,7 @@ Continue locating accessible question text/PDF bytes from the existing archives.
 
 ## Phase 3 update — 6 June Shift 1 extraction
 - 100/100 answer-key entries and subject labels recorded; subject counts reconcile to GA 40 / Reasoning 32 / Maths 28.
-- 94/100 full text-based stems and all four options transcribed from indexed Viijeta page content.
+- 98/100 full text-based stems and all four options transcribed from indexed Viijeta page content.
 - 77/100 topic labels populated.
 - Q24 and Q63 are image-only figure items in the indexed extract; Q53–Q56 have answer keys but unrecovered stems/options.
 - Hindi transcription and extraction of 2016 / 2020–21 papers remain pending. Phase 3 is not complete overall.
