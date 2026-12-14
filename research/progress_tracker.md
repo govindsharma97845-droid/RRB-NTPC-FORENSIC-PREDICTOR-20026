@@ -1,43 +1,42 @@
 # Project Progress Tracker — 2026-12-14
 
-| Workstream | Target | Current evidence-based status | Decision |
+| Workstream | Target | Evidence-based status | Decision |
 |---|---|---|---|
-| 2016 CEN 03/2015 CBT-1 | 71 shifts | 49+ distinct archive leads; 1 PDF opened/inspected; actual retrieved coverage not established | Continue briefly; do not block analysis |
-| CEN 01/2019 CBT-1 (2020–21) | 133 shifts | QMaths claims Hindi set for 133; two legacy bulk Drive links identified; no PDF bytes retrieved | Keep bulk links as leads; proceed with available sources |
-| CEN 05/2024 CBT-1 (June 2025) | Full shift universe to be normalized | Multiple Hindi-first archives identified; 5 Jun Shift 1 has 100 topic rows; 6 Jun Shift 1 identified and sampled; 47-paper archive index claim; no local PDF binaries | Continue shift extraction and build shift-level comparisons |
-| Question extraction | Question-level database | 5 Jun 2025 S1: 100 topic-label rows, CSV repaired, key option numbers captured. 6 Jun 2025 S1: 100 answer-key rows; 98 complete stems + four options; 80 topic labels; Q24/Q63 figure images pending | 30 stems/options, Hindi transcription, older cycles and duplicate audit remain pending |
-| Topic taxonomy | Maths / Reasoning / GA | Initial normalized taxonomy committed; all 100 questions have subject/topic/subtopic labels | Review fine-grained subtopics as more shifts are added |
-| Frequency analysis | Cycle/shift-normalized | One-shift descriptive counts computed; topic repetitions identified as same-topic candidates only, not duplicates | Aggregate after more shifts and exact-stem comparison |
-| Backtesting | Chronological | Methodology committed; no valid test set yet | Execute after extraction |
-| Dec 2026 prediction | Evidence-weighted report | Not yet generated | Do not create unsupported predictions |
+| 2016 CEN 03/2015 CBT-1 | 71 shifts | 49+ archive leads; 1 PDF inspected; retrieved coverage unknown | No coverage percentage claim |
+| 2020–21 CEN 01/2019 CBT-1 | 133 claimed Hindi sets | Archive claim and bulk links found; no PDF bytes retrieved | Leads only |
+| 2025 CEN 05/2024 CBT-1 | Shift universe | Multiple archive indexes; individual shift coverage not normalized | Work session-by-session |
+| 5 Jun 2025 9:00 AM | 100 questions | 100 topic-label rows; 0 complete option sets; Q1 matches 9:00 AM index | Existing CSV provisionally maps to 9:00 AM |
+| 5 Jun 2025 12:45 PM | 100 questions | Time-specific page found; indexed Q1–Q3 sample; no CSV | Extract separately |
+| 5 Jun 2025 4:30 PM | 100 questions | Time-specific page found; indexed Q1 sample; no CSV | Extract separately |
+| 5 Jun identity conflict | Resolve generic Shift 1 label | Viijeta sphere Q1 conflicts with 9:00 AM Paika Q1 | Quarantined |
+| 6 Jun 2025 Shift 1 | 100 questions | 100 answer keys + subject labels; GA40/R32/M28; 98 full stems/options; 80 topics; Q24/Q63 image gaps | Incomplete |
+| Hindi transcription | Source Hindi text | 0 complete shift transcriptions | Pending |
+| Topic frequency | Cross-shift/cycle | Narrow single-shift descriptive data only | No predictive weighting |
+| Duplicate analysis | Exact/concept duplicates | No cross-cycle stem adjudication | Pending |
+| Backtesting | Leakage-aware | June 2025 inspected before prediction freeze; March 2026 checkpoint now retrospective | No blind-test claim |
+| Dec 2026 prediction | Evidence-weighted | Not generated; breadth insufficient | No false precision |
 
-## Repository outputs committed
+## Key outputs
+- data/question_bank_2025_06_05_s1.csv
+- data/question_bank_2025_06_06_s1.csv
+- data/source_register.csv
 - research/2025_cycle_collection_catalog.md
+- research/phase3_question_bank_quality_audit.md
 - research/analysis_methodology.md
-- data/topic_taxonomy.csv
-- data/question_bank_schema.csv
-- data/source_register.csv (2025 leads appended)
-- README.md (status update)
+- PROJECT_PROTOCOL.md
 
-## Constraints encountered
-- GitHub text connector cannot store binary PDF downloads.
-- Several third-party pages block automated opening or require sign-in.
-- Search-indexed paper leads are not counted as downloaded papers.
-- A QMaths PDF titled “2025” was excluded from June 2025 data because its own index dates the papers 16–27 March 2026.
+## Data quality gates
+- 6 June CSV: 100 rows × 18 columns; no malformed row widths.
+- 6 June: 100 answer options, 100 subject labels (GA40/Reasoning32/Maths28), 80 topics, 98 text stems/options.
+- Q24/Q63 need source figures; do not invent visuals.
+- 5 June CSV is topic-label-only. Q1 aligns with 9:00 AM; do not append 12:45 PM or 4:30 PM material.
+- Viijeta generic 5 June Shift 1 sphere Q1 remains quarantined due identity conflict.
 
-## Immediate next action
-Continue locating accessible question text/PDF bytes from the existing archives. When one usable full shift is accessible, extract it into the question-bank schema and build a small validated sample rather than waiting for full-cycle coverage.
+## Constraints
+- GitHub text connector does not establish local PDF binaries.
+- Some pages block direct opening; search-indexed excerpts are not full paper retrieval.
+- Keep candidate-response keys, third-party keys and official RRB keys distinct.
+- No paid APIs, subscriptions or cloud compute.
 
-## Phase 3 audit update (2026-12-14)
-- Fixed a one-column CSV alignment defect in `data/question_bank_2025_06_05_s1.csv`; restored source URL/type/status to their correct schema columns across all 100 rows.
-- Moved printed answer-key option numbers from notes into `correct_answer` for all 100 rows. These are source-key entries, not independently re-solved answers.
-- Added `research/phase3_question_bank_quality_audit.md` with data-quality findings and extraction rules.
-- Still missing: full question wording, all four option texts, Hindi transcription, additional complete shifts, 2016/2020–21 question extraction, and stem-level duplicate adjudication.
-- Phase 3 remains PARTIALLY COMPLETE; do not mark complete based on topic labels alone.
-
-## Phase 3 update — 6 June Shift 1 extraction
-- 100/100 answer-key entries and subject labels recorded; subject counts reconcile to GA 40 / Reasoning 32 / Maths 28.
-- 98/100 full text-based stems and all four options transcribed from indexed Viijeta page content.
-- 80/100 topic labels populated.
-- Q24 and Q63 are image-only figure items in the indexed extract; Q53–Q56 have answer keys but unrecovered stems/options.
-- Hindi transcription and extraction of 2016 / 2020–21 papers remain pending. Phase 3 is not complete overall.
+## Phase 3 decision
+INCOMPLETE. Multi-cycle, multi-shift, full-text question coverage has not been achieved. Complete source collection, identity reconciliation and stem validation before prediction.
