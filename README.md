@@ -1,13 +1,33 @@
 # RRB-NTPC-FORENSIC-PREDICTOR-20026
 RRB NTPC Graduate CBT-1 Research and Prediction Project
 
-## Current research status (2026-12-14)
+## Current evidence status (2026-12-14)
+- Scope: Graduate CBT-1 targeting December 2026; exclude Undergraduate and CBT-2.
+- 2016 CEN 03/2015: 49+ archive leads catalogued; one PDF inspected; retrieved coverage unknown.
+- 2020–21 CEN 01/2019: archive claims 133 Hindi shift sets; links are leads only, no PDF bytes retrieved.
+- 2025 CEN 05/2024: multiple archives identified. A 47-paper archive claim is not an inspected-paper count.
+- 5 June 2025 9:00 AM: existing CSV Q1 (Paika Rebellion) matches the time-specific 9:00 AM paper index; 100 topic-label rows, not full stems/options.
+- 5 June 12:45 PM and 4:30 PM are separate papers and must not be merged into that CSV.
+- A conflicting generic 5 June Shift 1 page has a sphere Q1; quarantined pending session identity resolution.
+- 6 June 2025 Shift 1: 100 answer keys and subject labels (GA40/R32/M28), 98 text stems/options, 80 topics; Q24/Q63 figures missing. Key is third-party-labelled RRB official, not independently cross-checked.
+- Phase 3 remains INCOMPLETE. See research/phase3_question_bank_quality_audit.md and research/progress_tracker.md.
 
-- 2016: 49+ distinct date/shift leads catalogued; 1 PDF opened/inspected; no 70–80% retrieved-paper coverage claim.
-- 2020–2021 CEN 01/2019: QMaths claims 133 Hindi shift sets; bulk links identified but PDF bytes not retrieved in this pass.
-- 2025 CEN 05/2024: multiple Hindi-first archives catalogued; file-level retrieval/shift coverage not yet established.
-- 2025 archive false-positive: a QMaths PDF labeled “2025” contains March 2026 dates; excluded from the June 2025 historical set.
-- Phase 3: 5 June 2025 Shift 1 has 100 topic-label records; 6 June 2025 Shift 1 has 100 answer-key and subject records (GA 40 / Reasoning 32 / Maths 28); 98 full text-based stems and four options are transcribed, 80 topic labels are populated, Q24/Q63 figure images remain pending. Hindi text remains missing.
-- Phase 3 quality audit: `research/phase3_question_bank_quality_audit.md`.
-- Phase 3 quality audit: `research/phase3_question_bank_quality_audit.md`.
-- Next work: transcribe full question stems/options from accessible Hindi-first sources, extract additional shifts, then perform stem-level duplicate checks. Missing PDFs will not block progress.
+## Research discipline
+Identify each paper by CEN, level, CBT stage, date and actual session time. Search-indexed text, opened pages, inspected PDFs, downloaded files and locally stored binaries are different evidence states. Never infer missing questions, answers, figures or paper identity.
+
+June 2025 was inspected before a prediction was frozen, so it cannot be called a blind backtest. March 2026 is also historical as of this status date; any comparison must disclose leakage unless a genuinely timestamped pre-exam prediction exists.
+
+## Key files
+- PROJECT_PROTOCOL.md
+- data/source_register.csv
+- data/question_bank_schema.csv
+- data/topic_taxonomy.csv
+- data/question_bank_2025_06_05_s1.csv
+- data/question_bank_2025_06_06_s1.csv
+- research/2025_cycle_collection_catalog.md
+- research/phase3_question_bank_quality_audit.md
+- research/progress_tracker.md
+- research/analysis_methodology.md
+
+## Next research gate
+Resolve the 5 June session-label conflict, extract 5 June 12:45 PM and 4:30 PM separately, recover 6 June Q24/Q63 source figures, obtain actual 2016 and 2020–21 question files, and run cross-cycle stem comparisons before prediction.
