@@ -40,3 +40,9 @@
 
 ## Phase 3 decision
 INCOMPLETE. Multi-cycle, multi-shift, full-text question coverage has not been achieved. Complete source collection, identity reconciliation and stem validation before prediction.
+## 5 June 2025 source retrieval update
+- 9:00 AM: independently matched explicit-time Edurev paper to current CSV Q1–Q5 fingerprint; current 100-row CSV remains topic labels only.
+- 12:45 PM: full indexed 100-question source located; no structured extraction committed yet.
+- 4:30 PM: direct candidate-response PDF opened; text layer provides most question stems/options; figures and answer-key confirmation remain incomplete. No structured CSV committed yet.
+- The generic Viijeta “Shift 1” paper remains quarantined; it is not the same 9:00 AM paper.
+- Phase 3 remains INCOMPLETE; source retrieval progress does not equal question-bank extraction completion.
