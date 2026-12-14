@@ -85,3 +85,14 @@ Source:
 https://viijeta.com/previous-year-question-paper/rrb/rrb-ntpc-graduate/cbt-1-6-june-2025-shift-1
 
 Phase 3 is materially advanced but not fully complete for the overall project. The 6 June shift now has 94 complete text-based question records; two figure-based records and four text records still need source-image/response-sheet recovery. Older 2016 and 2020–21 cycles and Hindi transcriptions also remain outstanding.
+
+## Latest extraction completion — 6 June 2025 Shift 1
+
+The previously unrecovered Q53–Q56 were found in the indexed page text and transcribed with all four options. The 6 June Shift 1 CSV now validates as:
+- 100/100 IDs and answer-key option numbers.
+- 100/100 subject labels (GA 40, Reasoning 32, Mathematics 28).
+- 80/100 topic labels.
+- 98/100 text-based questions with stem and four option texts.
+- Q24 and Q63 are figure-based questions whose actual figure/option artwork is represented by source image placeholders only; image review remains pending.
+- The CSV has 100 data rows, all with the required 18 columns; no row-width errors.
+- 5 June Shift 1's 100 rows still contain topic labels rather than full stems/options.
