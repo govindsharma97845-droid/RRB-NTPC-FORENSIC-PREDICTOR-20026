@@ -130,3 +130,40 @@ Its contents page lists ten 2016 CBT-1 solved papers: 3 Apr S3; 12 Apr S3; 16 Ap
 
 ## Updated count
 The earlier 42 distinct date/shift leads are now expanded by Embibe and Cosmo entries. At least 47 distinct date/shift leads are identifiable across the explicitly named sources, before full Cosmo row extraction and deduplication. These remain leads, not a count of downloaded files. No 71/71 claim is made.
+
+
+## Additional source index G — AglaSem (new cross-check)
+Index: https://career.aglasem.com/railway/rrb-ntpc/previous-papers
+The index states it has 24 files for 2016. The visible list includes the following useful leads and language variants:
+- 2016-04-28 Shift 3 Hindi
+- 2016-03-31 Shift 3 Gujarati
+- 2016-04-27 Shift 1 Hindi
+- 2016-04-22 Shift 1 Bengali
+- 2016-04-18 Shift 2 Hindi
+- 2016-04-06 Shift 1 English
+- 2016-04-11 Shift 3 Hindi
+- 2016-04-11 Shift 2 Hindi
+- 2016-04-09 Shift 3 Hindi
+- 2016-04-06 Shift 2 Hindi
+- 2016-04-05 Shift 3 Hindi and English
+- 2016-04-04 Shift 1 Hindi
+- 2016-04-03 Shift 2 English
+- 2016-05-02 Shift 2 Hindi
+- 2016-04-03 Shift 1 English
+- 2016-04-02 Shift 2 English and Hindi
+- 2016-04-02 Shift 1 Hindi
+- 2016-03-29 Shift 2 Hindi
+- 2016-04-30 Shift 3 Hindi
+- 2016-04-05 Shift 1 Hindi
+- 2016-04-18 Shift 1 Gujarati
+- 2016-04-19 Shift 1 Hindi
+AglaSem links to PDFs hosted on docs.aglasem.com. These are file-level archive entries; language variants are retained separately pending content deduplication.
+
+## New findings from current search
+- The 2016 CBT-1 cycle was held 28–31 March and 2 April–3 May, in three daily shifts according to Schools360. Official RRB notice confirms 71 shifts in 25 days. The archive listings still do not establish complete 71-shift coverage.
+- AglaSem independently corroborates 2 May Shift 2 and surfaces 31 March Shift 3 Gujarati and 22 April Shift 1 Bengali variants.
+- Cosmo Classes now explicitly exposes 29 April Shift 1, 29 April Shift 2, 30 April Shift 2 and 30 April Shift 3 entries; Hindi/English variants are separate PDFs.
+- Examday.ai claims a combined question bank of 791 questions across GA, Maths and Reasoning, but this is a question-bank aggregation, not proof of 71 shift PDFs. Keep it as a secondary question-research source, not a shift-count source.
+
+## Current count caution
+The union of previously enumerated shift leads plus newly identified AglaSem/Cosmo entries is now at least 49 distinct date/shift leads, with multiple additional language versions. This is still an index-level lead count, not a count of downloaded PDFs or verified unique shifts. Continue extracting each archive's complete 2016 row list and compare against the 71-shift schedule.
