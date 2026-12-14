@@ -93,3 +93,23 @@ Direct opening of the time-specific pages was blocked in this pass. Search-index
 
 ### Archive count caveat
 The 47-paper figure is an archive's claimed collection size, not the project's inspected-paper count. Do not report it as retrieved coverage.
+## New direct-source verification — 14 December 2026
+
+### 5 June 2025, 9:00 AM — independent session confirmation
+- Edurev page explicitly identifies the paper as RRB NTPC Graduate Level I and gives test time 9:00 AM–10:30 AM. Its Q1–Q5 wording/options match the time-specific Handwritten Notes page and the first rows of the repository's existing CSV: https://edurev.in/p/424522/rrb-ntpc-cbt-1-question-paper-held-on-5-jun-2025-shift-1
+- Handwritten Notes search-indexed page claims all 100 questions, options and answers, with 7 figure/formula items: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-0900
+- This strengthens the mapping of the existing topic-label CSV to 9:00 AM. It does not upgrade that CSV to full transcription.
+
+### 5 June 2025, 12:45 PM — full indexed paper lead
+- Handwritten Notes search-indexed page exposes the full 100-question paper, options and answers and reports 8 figure/formula items: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-1245
+- Independent Edurev candidate response page identifies the same Q1–Q3 fingerprint and 12:45 PM–2:15 PM session: https://edurev.in/p/424523/rrb-ntpc-cbt-1-pyq-paper-held-on-5-jun-2025-shift-2
+
+### 5 June 2025, 4:30 PM — PDF opened
+- Direct PDF: https://cdn-images.prepp.in/public/image/shift_3_aad70c83bc645c3cb2120a546c3410f3.pdf
+- Opened PDF metadata explicitly states 5 June 2025, 4:30 PM–6:00 PM, RRB NTPC Graduate Level I. Text extraction exposes question stems/options for most of the paper, including the full coding setup at Q1.
+- Some items are figure-dependent or have incomplete text extraction (examples include Q3, Q34, Q39, Q41, Q57, Q82 and Q90). The text layer also does not reliably reveal the selected/correct option. No answer key is inferred from visual green highlights unless image inspection confirms it.
+- Handwritten Notes indexed page claims all 100 questions/options/answers and 10 figure/formula items: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-1630
+
+### Identity conflict disposition
+- The existing 5 June CSV is now corroborated as the 9:00 AM paper by matching its Paika-Rebellion Q1 to the explicit-time Edurev paper.
+- The Viijeta page labelled generic 5 June Shift 1 still starts with a sphere surface-area question and is not the 9:00 AM paper. It remains quarantined as a mislabeled or otherwise distinct paper until its actual session identity is independently established.
