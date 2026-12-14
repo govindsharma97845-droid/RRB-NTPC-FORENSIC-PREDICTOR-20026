@@ -167,3 +167,49 @@ AglaSem links to PDFs hosted on docs.aglasem.com. These are file-level archive e
 
 ## Current count caution
 The union of previously enumerated shift leads plus newly identified AglaSem/Cosmo entries is now at least 49 distinct date/shift leads, with multiple additional language versions. This is still an index-level lead count, not a count of downloaded PDFs or verified unique shifts. Continue extracting each archive's complete 2016 row list and compare against the 71-shift schedule.
+
+
+## Language priority update — Hindi first, English fallback
+User instruction (2026-12-14): search for Hindi-medium papers first. If a date/shift has no Hindi version found after checking available archives, retain an English version as fallback. Do not prioritize Gujarati/Bengali or other languages unless they help identify a shift for which Hindi/English is unavailable.
+
+### Hindi-specific entries newly surfaced in AglaSem / Cosmo search results
+AglaSem (https://career.aglasem.com/railway/rrb-ntpc/previous-papers) explicitly labels these 2016 PDFs as Hindi:
+- 2016-04-28 Shift 3
+- 2016-04-18 Shift 2
+- 2016-04-11 Shift 3
+- 2016-04-11 Shift 2
+- 2016-04-09 Shift 3
+- 2016-04-06 Shift 2
+- 2016-04-05 Shift 3
+- 2016-04-04 Shift 1
+- 2016-05-02 Shift 2
+- 2016-04-02 Shift 2
+- 2016-04-02 Shift 1
+- 2016-03-29 Shift 2
+- 2016-04-30 Shift 3
+- 2016-04-05 Shift 1
+- 2016-04-19 Shift 1
+It also lists 27 Apr Shift 1 Hindi and 28 Apr Shift 3 Hindi; other entries are English or regional-language versions.
+
+Cosmo Classes (https://cosmoclasses.com/previous-year-question-papers-1/rrb-ntpc-cbt-1-previous-year-question-papers-answer-keys) search index explicitly shows Hindi versions for:
+- 2016-04-30 Shift 3
+- 2016-04-30 Shift 2
+- 2016-04-29 Shift 2
+- 2016-04-29 Shift 1
+- 2016-04-28 Shifts 1, 2, 3
+- 2016-04-27 Shifts 1, 2
+- 2016-04-22 Shifts 1, 2, 3
+- 2016-04-03 Shift 2
+- 2016-04-02 Shifts 1, 2, 3
+- 2016-03-31 Shift 2
+- 2016-03-30 Shifts 2, 3
+- 2016-03-29 Shifts 1, 2, 3
+- 2016-03-28 Shifts 1, 2, 3
+This search-index extract provides language labels but the PDFs still need opening/downloading and duplicate checking.
+
+### Other archive cross-check — ExamSiri
+Index: https://www.examsiri.com/railway/Other/RRB/rrb-ntpc
+ExamSiri lists 2016 CBT-1 file entries including 7 Apr Shift 3, 9 Apr Shift 3, 11 Apr Shift 3 Hindi, 12 Apr Shift 2, 16 Apr Shift 2, 18 Apr Shift 2, 19 Apr Shift 3, 22 Apr Shift 1 and 3, 28 Apr Shift 1 Hindi and Shift 3 Hindi, 29 Apr Shift 2. Where the index does not explicitly state language, mark language as unknown until the PDF is opened; do not assume Hindi.
+
+### Revised working rule
+For every date/shift row maintain separate fields: Hindi PDF URL/status, English fallback URL/status, language certainty, source, and download/inspection status. Hindi is preferred; English is used only if no Hindi version is found. Current totals are still discovery leads, not downloaded-file totals. Do not state 71/71 complete until every shift has a Hindi or English fallback paper located.
