@@ -1,0 +1,50 @@
+# RRB NTPC Graduate CBT-1 — 2025 cycle collection catalogue
+
+## Cycle identity
+- Recruitment: CEN 05/2024 (Graduate Level).
+- CBT-1 dates: 5 June 2025 to 24 June 2025.
+- This is distinct from the 2026 Graduate recruitment cycle.
+- Scope: Graduate Level CBT-1 only; exclude Undergraduate and CBT-2.
+
+## Hindi-first archive leads
+1. Adda247: https://www.adda247.com/jobs/rrb-ntpc-previous-year-question-paper/
+   Search-indexed table exposes Hindi and English shift links for 5 June onward, including three shifts on 5, 6, 9, 10 and 11 June.
+2. CareerPower: https://www.careerpower.in/rrb-ntpc-previous-year-question-papers.html
+   Search-indexed table labels CEN-era Graduate CBT-1 papers by date and shift, with Hindi and English PDF columns.
+3. Testbook: https://testbook.com/rrb-ntpc/previous-year-papers
+   Search-indexed table lists 5 June 2025 Shift 1–3 and subsequent dates, Hindi and English papers with answers; describes papers as memory-based compilations based on released answer keys.
+4. AglaSem: https://career.aglasem.com/index.php/railway/rrb-ntpc/previous-papers/2025
+   Search index lists all-days English compilation and Hindi/English day-wise papers from 5 June through 24 June.
+5. BankersAdda Hindi: https://hindi.bankersadda.com/rrb-ntpc-previous-year-paper-hindi/
+   Search-indexed Hindi table lists three shifts on dates beginning 5 June, 6 June, 9 June, 10 June and 11 June.
+6. PW: https://www.pw.live/railway/exams/rrb-ntpc-2025-graduate-level-cbt-1-question-paper
+   Search-indexed list contains selected shift papers dated 5–24 June 2025.
+7. QuestionPaper.in: https://www.questionpaper.in/question-papers/rrb-ntpc-exam/year-2025
+   Search index exposes separate Hindi and English entries for 5 June shifts 1–3, 6 June shifts 1–3, 9 June and later dates. Individual page labels some items as candidate response prints with correct answers, but access may require sign-in.
+8. Oliveboard: https://www.oliveboard.in/blog/rrb-ntpc-graduate-level-previous-year-question-papers/
+   Search-indexed schedule confirms CEN 05/2024 Graduate CBT-1 dates 5–24 June 2025 and shift-wise paper links.
+
+## Important false-positive excluded
+A QMaths PDF discovered during this search is titled “RRB NTPC Graduate 2025 CBT-1” and claims 24 shifts, but its own index dates the sets 16–27 March 2026 (and labels CEN 06/2025). It is NOT the June 2025 CEN 05/2024 paper set. Exclude it from the 2025 dataset. It may be relevant to a separate 2026 cycle only after its actual CEN and exam identity are independently mapped.
+PDF: https://rank.qmaths.in/pdfs/rrb-ntpc-graduate-2025/cbt1/sections/v1/RRB-NTPC-Graduate-2025-CBT1-HI-General-Intelligence-and-Reasoning.pdf
+
+## Specific Hindi paper lead inspected in search index
+- 5 June 2025 Shift 1 Hindi candidate response print:
+  https://www.questionpaper.in/question-papers/rrb-ntpc-exam/year-2025/cbt-1-graduate-05-jun-2025-shift-1-hindi
+  The indexed page describes it as a Hindi candidate response print with correct answer marked, but the page requires sign-in to view the paper.
+- Scribd listing for 5 June 2025 Shift 1 Hindi, 42 pages:
+  https://www.scribd.com/document/973170164/RRB-NTPC-Graduate-Level-CBT-I-Official-Paper-Held-on-05-Jun-2025-Shift-1-Hindi
+  Search extraction shows question text and answers, but this is not a locally downloaded file and should not be counted as a retrieved PDF.
+
+## Status
+- Multiple independent Hindi-first archive indexes identified.
+- No complete 2025 PDF set has been downloaded into project storage in this pass.
+- No shift coverage percentage is claimed yet because the full shift universe and file-by-file retrieval have not been normalized.
+- Immediate next stage: use any accessible complete paper source for question extraction and build the topic taxonomy; do not block on the inaccessible indexes or individual missing PDFs.
+
+## Collection rules
+- Track each date + shift once; language variants are separate files, not separate shifts.
+- Mark links as index lead, direct PDF, downloaded, opened, or inspected.
+- Prefer Hindi complete papers; English is fallback only.
+- Record memory-based / candidate-response / reconstructed status as stated by the source.
+- Exclude 2026-dated papers from the 2025 historical dataset even if an archive page labels them “2025”.
