@@ -126,3 +126,15 @@ INCOMPLETE. Current question-level coverage is limited to one 6 June shift (98 t
 - 4:30 PM candidate-response PDF was opened and its text layer inspected. Metadata confirms 5 June 2025, 4:30–6:00 PM, Graduate Level I. Most question text/options are exposed, but several questions are figure-dependent or incomplete in text extraction and answer highlighting is not reliably represented in the text layer.
 - The Viijeta generic Shift 1 page is now conclusively not corroboration for the current 9:00 AM CSV because its Q1 differs from the explicitly timed Edurev/Handwritten Notes paper. Keep it quarantined.
 - No new question rows have been added yet from the 4:30 PM PDF; source inspection is not equivalent to completed structured extraction.
+
+## 5 June 2025 — 4:30 PM Shift 3 answer-key capture
+
+Source: Handwritten Notes time-specific page:
+https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-1630
+
+- Added `data/question_bank_2025_06_05_s3_answer_key.csv` with 100 numbered rows and all 100 answer-option numbers.
+- The page identifies the session as 4:30 PM–6:00 PM on 5 June 2025, Graduate CBT-1, and states that the paper is based on a candidate response sheet. It claims 100 questions, all options and correct answers, and 10 figure/formula items.
+- The answer key is third-party indexed content, not an official RRB-hosted key. The source page itself could not be opened directly; the indexed result exposed the answer-key sequence. Treat these as transcribed third-party candidate-response-sheet answers, not independently validated official answers.
+- A separate Prepp PDF independently confirms the exam date, time, and Graduate Level I identity and exposes question text/options for many items. The PDF text extraction has malformed layout and figure-dependent gaps; this CSV deliberately leaves stem/options blank rather than fabricating or silently normalizing them.
+- The 100-row answer-key file is an answer-key capture, NOT a full question-bank extraction. It does not count as 100 fully transcribed questions. Visual verification remains necessary for figure/formula questions and ambiguous PDF text.
+
