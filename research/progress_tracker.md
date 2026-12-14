@@ -7,7 +7,7 @@
 | 2025 CEN 05/2024 CBT-1 | Shift universe | Multiple archive indexes; individual shift coverage not normalized | Work session-by-session |
 | 5 Jun 2025 9:00 AM | 100 questions | 100 topic-label rows; 0 complete option sets; Q1 matches 9:00 AM index | Existing CSV provisionally maps to 9:00 AM |
 | 5 Jun 2025 12:45 PM | 100 questions | Time-specific page found; indexed Q1–Q3 sample; no CSV | Extract separately |
-| 5 Jun 2025 4:30 PM | 100 questions | Time-specific page found; indexed Q1 sample; no CSV | Extract separately |
+| 5 Jun 2025 4:30 PM | 100 questions | 100 answer-key options captured in separate answer-key-only CSV; PDF text exposes many stems/options but normalization and figure review pending | Not a full extraction |
 | 5 Jun identity conflict | Resolve generic Shift 1 label | Viijeta sphere Q1 conflicts with 9:00 AM Paika Q1 | Quarantined |
 | 6 Jun 2025 Shift 1 | 100 questions | 100 answer keys + subject labels; GA40/R32/M28; 98 full stems/options; 80 topics; Q24/Q63 image gaps | Incomplete |
 | Hindi transcription | Source Hindi text | 0 complete shift transcriptions | Pending |
