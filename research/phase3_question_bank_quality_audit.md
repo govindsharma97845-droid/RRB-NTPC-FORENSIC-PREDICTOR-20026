@@ -55,3 +55,12 @@ https://viijeta.com/previous-year-question-paper/rrb/rrb-ntpc-graduate/cbt-1-6-j
 - 6 June 2025 Shift 1: 100 answer-key records; 73 topic-labelled; full question text/options still pending.
 - Neither shift has a complete Hindi transcription in the repository.
 - Phase 3 remains INCOMPLETE. A record containing only an answer-key option is not counted as a fully extracted question.
+
+## 6 June Shift 1 — verbatim extraction progress
+
+A further transcription pass added full question stems and all four option texts for Q1–Q23, Q25–Q40, Q48–Q52, Q57–Q62, Q64–Q66, Q77–Q83, Q87–Q90, and Q95–Q100.
+- Full stem + options transcribed: 70/100.
+- Answer-key option entries: 100/100 (third-party page labels these as RRB official key).
+- Remaining questions without full stem/options: 30/100 (including figure-based items where the indexed text only shows an image placeholder).
+- Hindi transcription: 0/100.
+- Source verification: indexed Viijeta paper page; not cross-checked against the candidate response sheet PDF in this session.
