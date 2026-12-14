@@ -38,3 +38,15 @@ Use free sources and existing tools only. No paid APIs, subscriptions, paid GitH
 
 ## Initial status
 Repository and README access verified. Source register and question-level analysis are not yet complete.
+
+## Session identity and source-state controls
+- On multi-session dates, record actual session time where available; a generic shift label is insufficient when sources conflict.
+- Search-indexed excerpts, opened pages, inspected PDFs, downloaded binaries and locally stored files are separate retrieval states.
+- A third-party page calling a key official is not independent proof of official status. Record whether a candidate response sheet or official RRB key was directly checked.
+- Quarantine papers whose question fingerprints conflict with time-specific sources; do not merge their questions or keys.
+
+## Backtest chronology exception
+June 2025 questions were inspected before a June 2025 prediction was frozen. Any June 2025 comparison is retrospective and leakage-exposed, not a blind backtest. March 2026 is also in the past as of 14 December 2026; disclose prior exposure and require timestamped pre-exam predictions for valid blind backtesting.
+
+## Phase 3 completion gate
+Mark Phase 3 complete only when in-scope cycles/shifts have inclusion/exclusion decisions, source identity is reconciled, question text/options are captured or explicitly flagged inaccessible/figure-dependent, language provenance is recorded, answer-key provenance/confidence is recorded, and cross-cycle stem duplicate checks are complete. Topic-label-only data does not satisfy full extraction.
