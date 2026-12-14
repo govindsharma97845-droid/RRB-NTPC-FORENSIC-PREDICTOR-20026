@@ -7,7 +7,7 @@ RRB NTPC Graduate CBT-1 Research and Prediction Project
 - 2020–2021 CEN 01/2019: QMaths claims 133 Hindi shift sets; bulk links identified but PDF bytes not retrieved in this pass.
 - 2025 CEN 05/2024: multiple Hindi-first archives catalogued; file-level retrieval/shift coverage not yet established.
 - 2025 archive false-positive: a QMaths PDF labeled “2025” contains March 2026 dates; excluded from the June 2025 historical set.
-- Phase 3: 5 June 2025 Shift 1 has 100 topic-label records; 6 June 2025 Shift 1 has 100 answer-key records (73 topic-labelled, 27 unclassified). Neither is a complete verbatim question/options transcription; Hindi text remains missing.
+- Phase 3: 5 June 2025 Shift 1 has 100 topic-label records; 6 June 2025 Shift 1 has 100 answer-key records; 70 questions now have full stems and all four options transcribed, 73 have topic labels, and 30 full transcriptions remain pending. Hindi text remains missing.
 - Phase 3 quality audit: `research/phase3_question_bank_quality_audit.md`.
 - Phase 3 quality audit: `research/phase3_question_bank_quality_audit.md`.
 - Next work: transcribe full question stems/options from accessible Hindi-first sources, extract additional shifts, then perform stem-level duplicate checks. Missing PDFs will not block progress.
