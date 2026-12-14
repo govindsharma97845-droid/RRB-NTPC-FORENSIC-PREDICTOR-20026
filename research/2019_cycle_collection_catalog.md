@@ -115,3 +115,72 @@ Status: index leads.
 - No PDFs have yet been downloaded and inspected in this research pass.
 - QMaths claims a 133-shift Hindi set, which is the best next acquisition target.
 - Next action: harvest the QMaths Hindi PDF and its shift index first; then fill gaps / cross-check with Testbook, ExamSiri, EduRev and BankersAdda.
+
+
+## Collection expansion — 2026-12-14 (user requested collection without further verification)
+
+### Highest-coverage Hindi source: QMaths
+Main page: https://rank.qmaths.in/rrb-ntpc-2019-cbt-1-question-paper-pdf-download
+
+The search-indexed page exposes the following bulk collection targets:
+- Hindi official-answer-key / response-sheet format: all 133 shifts, 13,300 questions, 2,684 pages, 246.2 MB.
+- Hindi complete curated paper: all 133 shifts, 13,300 questions, 4,100 pages, 285.9 MB.
+- Hindi Mathematics subject book: all 133 shifts, 3,990 questions, 1,204 pages, 72.4 MB.
+- Hindi General Intelligence & Reasoning subject book: all 133 shifts, 3,990 questions, 1,537 pages, 118.8 MB.
+- Hindi General Awareness subject book: all 133 shifts, 5,320 questions, 1,487 pages, 101.6 MB.
+- Hindi GA topic-wise book: 5,318 questions across 62 chapters, 1,437 pages, 101.4 MB.
+- QMaths page says English answer-key book covers 130 shifts; the 3 PM shifts of 23, 24 and 31 July 2021 are missing in English. Hindi complete book includes all 133.
+These are bulk-file download targets and a single index may cover all shifts; do not create 133 separate rows until the shift index is available.
+
+### Additional Hindi shift-wise archive leads — ExamSiri
+Index: https://www.examsiri.com/railway/Other/RRB/rrb-ntpc
+Search-indexed file listings explicitly expose Hindi PDFs for many shifts. Additional examples now captured:
+- 2021-02-03 S1/S2
+- 2021-03-03 S1
+- 2021-02-04 S1/S2
+- 2021-03-04 S1/S2
+- 2021-04-05 S1/S2
+- 2021-02-05 S1
+- 2021-03-05 S1/S2
+- 2021-04-06 S2
+- 2021-04-07 S1
+- 2021-02-11 S1/S2
+- 2021-03-11 S1
+- 2021-01-11 S1/S2
+- 2021-02-12 S1
+- 2021-01-12 S1
+- 2021-03-12 S1
+- 2021-01-13 S2
+- 2021-02-17 S1/S2
+- 2021-01-17 S1/S2
+- 2021-01-18 S1/S2
+- 2021-01-19 S1/S2
+- 2021-03-19 S1
+- 2021-01-20 S1/S2
+- 2021-01-21 S1/S2
+- 2021-03-21 S1/S2
+- 2021-02-22 S2
+- 2021-01-22 S1/S2
+- 2021-02-23 S1
+- 2021-01-23 S1/S2
+- 2021-07-24 S1/S2
+- 2021-01-25 S1/S2
+- 2021-07-26 S1
+- 2021-02-27 S1/S2
+- 2021-01-27 S1/S2
+The search listing also includes English counterparts for many of these. Hindi remains the preferred collection target.
+
+### Additional Hindi shift-wise archive leads — BankersAdda
+Index: https://hindi.bankersadda.com/rrb-ntpc-previous-year-paper-hindi/
+Search-indexed Hindi listing has a large table of shift PDFs spanning Dec 2020 to July 2021, including:
+- 2020-12-28 S1/S2; 2020-12-29 S1/S2; 2020-12-30 S1/S2
+- January 2021 dates 04–31, many with 10:30 AM and 3:00 PM shifts
+- February 2021 dates 01–27, multiple two-shift days
+- March 2021 dates 01–21, multiple two-shift days
+- April 2021 dates 01–08
+- July 2021 dates 23, 24, 26, 27, 31
+Examples of directly named rows include 31 Jul 2021 3 PM; 31 Jul 2021 10:30 AM; 27 Jul 2021 10:30 AM; 26 Jul 2021 10:30 AM and 3 PM; 24 Jul 2021 10:30 AM and 3 PM; 23 Jul 2021 3 PM.
+Note: one row in the search extraction says 30.12.2021, likely a typo for 30.12.2020; retain as source text until link-level mapping.
+
+### Current collection approach
+User instruction: do not spend time on independent authenticity verification; continue collecting the remaining shift papers. Accordingly, prioritize bulk Hindi downloads and harvest shift links from QMaths, ExamSiri, BankersAdda, Testbook, EduRev, Schools360 and RRB Exam Portal. Keep only a minimal provenance/status note; do not block collection on verification.
