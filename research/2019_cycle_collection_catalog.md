@@ -184,3 +184,12 @@ Note: one row in the search extraction says 30.12.2021, likely a typo for 30.12.
 
 ### Current collection approach
 User instruction: do not spend time on independent authenticity verification; continue collecting the remaining shift papers. Accordingly, prioritize bulk Hindi downloads and harvest shift links from QMaths, ExamSiri, BankersAdda, Testbook, EduRev, Schools360 and RRB Exam Portal. Keep only a minimal provenance/status note; do not block collection on verification.
+
+
+## Download attempt log — 2026-12-14
+- Extracted two legacy QMaths Google Drive targets from its public download page:
+  - Hindi Part 1 (50 sets): https://drive.google.com/file/d/15NsSmZV6UMc57mbwrDSApNwz0bLEVfcF/view?usp=sharing
+  - Hindi Part 2 (75 sets): https://drive.google.com/file/d/1WzvlPgWX7SiRkbkPq0fROzn64G584cAH/view?usp=sharing
+- The current download environment could not retrieve the PDF bytes from these Drive links. No local PDF is claimed downloaded.
+- The newer QMaths page lists a consolidated Hindi complete-paper book (133 shifts, 285.9 MB), Hindi response-sheet book (133 shifts, 246.2 MB), and subject-wise Hindi books, but its page was not accessible for direct link extraction in this session.
+- Status: bulk files identified; PDF byte-download not completed. Do not mark any shift PDF as downloaded until the file is actually present in storage.
