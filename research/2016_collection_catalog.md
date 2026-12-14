@@ -1,0 +1,57 @@
+# 2016 CBT-1 Paper Collection Catalogue
+
+Collection policy: collect every publicly discoverable paper regardless of whether it is official, memory-based, scanned, or reformatted. Record provenance; do not reject a useful lead for lack of official authenticity. Do not describe a page listing as a downloaded PDF.
+
+## Source index A — RRB Exam Portal (third-party)
+Index: https://rrbexamportal.com/RRB-NTPC/tier-1/papers
+The site explicitly states it is not affiliated with RRB/Indian Railways. Its English index exposes these 26 date/shift paper pages. These are collection leads; individual PDF links exist on each page and are being harvested.
+
+| # | Exam date | Shift | Paper page |
+|---:|---|---:|---|
+| 1 | 2016-03-28 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/28-mar-2016-shift-1 |
+| 2 | 2016-03-29 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/29-mar-2016-shift-1 |
+| 3 | 2016-03-29 | 3 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/29-mar-2016-shift-3 |
+| 4 | 2016-03-30 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/30-mar-2016-shift-1 |
+| 5 | 2016-03-30 | 3 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/30-mar-2016-shift-3 |
+| 6 | 2016-03-31 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/31-mar-2016-shift-2 |
+| 7 | 2016-04-02 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/02-april-2016-shift-2 |
+| 8 | 2016-04-02 | 3 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/02-april-2016-shift-3 |
+| 9 | 2016-04-03 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/03-april-2016-shift-1 |
+| 10 | 2016-04-03 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/03-april-2016-shift-2 |
+| 11 | 2016-04-05 | 3 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/05-april-2016-shift-3 |
+| 12 | 2016-04-06 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/06-april-2016-shift-1 |
+| 13 | 2016-04-06 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/06-april-2016-shift-2 |
+| 14 | 2016-04-11 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/11-april-2016-shift-1 |
+| 15 | 2016-04-11 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/11-april-2016-shift-2 |
+| 16 | 2016-04-12 | 3 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/12-april-2016-shift-3 |
+| 17 | 2016-04-16 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/16-april-2016-shift-1 |
+| 18 | 2016-04-16 | 3 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/16-april-2016-shift-3 |
+| 19 | 2016-04-18 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/18-april-2016-shift-1 |
+| 20 | 2016-04-19 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/19-april-2016-shift-1 |
+| 21 | 2016-04-19 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/19-april-2016-shift-2 |
+| 22 | 2016-04-22 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/22-april-2016-shift-2 |
+| 23 | 2016-04-26 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/26-april-2016-shift-2 |
+| 24 | 2016-04-27 | 1 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/27-april-2016-shift-1 |
+| 25 | 2016-04-27 | 2 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/27-april-2016-shift-2 |
+| 26 | 2016-04-27 | 3 | https://rrbexamportal.com/RRB-NTPC/tier-1/papers/27-april-2016-shift-3 |
+
+## Source index B — Cosmo Classes
+Index: https://cosmoclasses.com/previous-year-question-papers-1/rrb-ntpc-cbt-1-previous-year-question-papers-answer-keys
+Search-indexed page reports 101 paper PDFs and 49 answer-key PDFs for 2016. These counts include language/source variants, not unique shifts. The page lists entries such as 28–30 April and 29 April; all entries must be deduplicated by date, shift, language and question overlap before treating them as distinct papers. Page access via automated open was unavailable during this pass, so direct files are not yet harvested.
+
+## Source index C — Guidely
+Index: https://guidely.in/previous-year-papers/rrb-ntpc
+Lists a 16 April 2016 CBT-1 memory-based paper and a separate 2016-17 CBT-2 section. Keep CBT-2 separate. The listed CBT-1 paper is a further collection lead.
+
+## First PDF actually opened
+28 March 2016 Shift 1:
+https://rrbexamportal.com/sites/default/files/rrb-ntpc-tier-1-papers-28-mar-2016-shift-1.pdf
+The PDF opens as 32 pages in the web index and its first page identifies “RRB NTPC 28th March 2016 Shift 1”, “Subject: RRB NTPC Graduate”. This is a third-party reproduction, not an official-hosted file. The visible extraction is incomplete/garbled for some question content; later question-bank extraction must inspect PDF pages/images where needed.
+
+## Current collection status
+- 26 individual date/shift page leads indexed from Source A.
+- 1 direct PDF opened and inspected (28 March 2016 Shift 1).
+- 101 PDF / 49 key counts reported by Source B, not yet deduplicated or individually downloaded.
+- At least 1 additional 16 April 2016 memory-based CBT-1 lead from Source C.
+- These are not yet 26 locally downloaded files. Continue harvesting the direct PDF URLs from each page and all additional archive entries.
+- Target: maximize available coverage, retain language variants, deduplicate only after content comparison, and preserve uncertain papers with an explicit source note.
