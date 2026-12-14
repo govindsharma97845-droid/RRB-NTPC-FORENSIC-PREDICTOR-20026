@@ -98,3 +98,35 @@ Google Drive destination URLs exposed by link clicks:
 - At least 42 distinct date/shift leads now identified by union of the two page indexes; this is not proof of 42 distinct downloaded files.
 - 2016 exam cycle dates shown by Schools360: 28–31 March and 2 April–3 May 2016. It lists 3 daily shift timings, but does not publish all 71 papers in the visible index.
 - Remaining unlisted shifts must be searched across other archives, including Cosmo Classes, Embibe, and other language-specific collections. Do not claim 71/71 until the date-shift matrix is filled.
+
+
+## Additional source index D — Embibe
+Index: https://www.embibe.com/exams/rrb-ntpc-question-paper/
+Embibe lists 2016 CBT-1 papers for:
+- 2016-03-29 Shift 2
+- 2016-03-31 Shift 3
+- 2016-04-02 Shift 1
+- 2016-04-02 Shift 2
+- 2016-04-03 Shifts 1 and 2
+- 2016-04-04 Shift 1
+- 2016-04-05 Shifts 1 and 3
+- 2016-04-06 Shifts 1 and 2
+- 2016-04-09 Shift 3
+- 2016-04-11 Shifts 1 and 2
+- 2016-04-18 Shift 2
+- 2016-04-22 Shift 1
+- 2016-04-27 Shift 1
+- 2016-04-28 Shift 3
+- 2016-05-02 Shift 2
+These are archive-index leads, not proof of local downloads. New entries beyond prior lists include 31 Mar S3, 2 Apr S1, 4 Apr S1, 22 Apr S1 and 2 May S2.
+
+## Additional source index E — Cosmo Classes
+Index: https://cosmoclasses.com/previous-year-question-papers-1/rrb-ntpc-cbt-1-previous-year-question-papers-answer-keys
+Search-indexed table exposes additional entries including 29 Apr Shift 1, 30 Apr Shift 2 and 30 Apr Shift 3, with Hindi/English variants. It reports 101 paper PDFs and 49 answer-key PDFs for 2016, but variants inflate counts. Direct page open is blocked in this browser, so full row-by-row extraction remains pending.
+
+## Additional source index F — consolidated solved-paper PDF
+PDF: https://d2bps9p1kiy4ka.cloudfront.net/5eb393ee95fab7468a79d189/07f647c1-c0b1-418d-b8d1-efde015bf069.pdf
+Its contents page lists ten 2016 CBT-1 solved papers: 3 Apr S3; 12 Apr S3; 16 Apr S3; 19 Apr S1 and S2; 26 Apr S2; 28 Mar S1; 27 Apr S1 and S2; 29 Apr S2. This is one combined PDF, not ten separate original files.
+
+## Updated count
+The earlier 42 distinct date/shift leads are now expanded by Embibe and Cosmo entries. At least 47 distinct date/shift leads are identifiable across the explicitly named sources, before full Cosmo row extraction and deduplication. These remain leads, not a count of downloaded files. No 71/71 claim is made.
