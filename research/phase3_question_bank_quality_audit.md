@@ -73,10 +73,10 @@ Current CSV quality counts after validation:
 - 100/100 question IDs.
 - 100/100 answer-key option numbers.
 - 100/100 subject labels; source distribution reconciles to General Awareness 40, Reasoning 32, Mathematics 28.
-- 77/100 topic labels are populated; 23 remain to be classified.
+- 80/100 topic labels are populated; 23 remain to be classified.
 - 98/100 complete question stems and all four option texts transcribed.
-- Q24 and Q63 are figure-based items represented only by image placeholders in the text extract; their actual diagrams/options require image access.
-- Q53–Q56 have answer-key option numbers and subject labels but full stem/options were not recoverable from the indexed text extraction. Their stem/options remain blank.
+- Q24 and Q63 are figure-based items; actual diagrams/options require image access.
+- Q53–Q56 were subsequently recovered and transcribed with all four options.
 - No Hindi version transcribed; the source page is English.
 - Answer-key values are third-party page entries labelled “RRB's official key”; they are not independently verified against candidate response sheets.
 - Duplicate groups are not assigned because stem-level comparisons across cycles have not yet been performed.
@@ -84,7 +84,7 @@ Current CSV quality counts after validation:
 Source:
 https://viijeta.com/previous-year-question-paper/rrb/rrb-ntpc-graduate/cbt-1-6-june-2025-shift-1
 
-Phase 3 is materially advanced but not fully complete for the overall project. The 6 June shift now has 98 complete text-based question records; two figure-based records and four text records still need source-image/response-sheet recovery. Older 2016 and 2020–21 cycles and Hindi transcriptions also remain outstanding.
+Phase 3 is materially advanced but not fully complete for the overall project. The 6 June shift now has 98 complete text-based question records; two figure-based records (Q24 and Q63) still need source-image recovery. Older 2016 and 2020–21 cycles and Hindi transcriptions also remain outstanding.
 
 ## Latest extraction completion — 6 June 2025 Shift 1
 
