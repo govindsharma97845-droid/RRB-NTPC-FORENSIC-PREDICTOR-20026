@@ -55,3 +55,46 @@ The PDF opens as 32 pages in the web index and its first page identifies “RRB 
 - At least 1 additional 16 April 2016 memory-based CBT-1 lead from Source C.
 - These are not yet 26 locally downloaded files. Continue harvesting the direct PDF URLs from each page and all additional archive entries.
 - Target: maximize available coverage, retain language variants, deduplicate only after content comparison, and preserve uncertain papers with an explicit source note.
+
+
+## Additional shifts found in Schools360 index (second-pass harvest)
+Source page: https://www.schools360.in/rrb-ntpc-cbt1-previous-year-question-papers/
+The page explicitly lists the following additional CBT-1 shift entries beyond the original 26-page RRB Exam Portal index. These are additional paper leads, not locally downloaded PDFs. Some entries expose Google Drive download links; others are text-only "Click Here" links without an exposed destination in the page extraction.
+
+| Exam date | Shift | Schools360 link status |
+|---|---:|---|
+| 2016-03-28 | 2 | Google Drive link exposed |
+| 2016-03-28 | 3 | Google Drive link exposed |
+| 2016-03-29 | 2 | Google Drive link exposed |
+| 2016-04-03 | 3 | Text link listed; destination not exposed |
+| 2016-04-05 | 1 | Google Drive link exposed |
+| 2016-04-07 | 3 | Text link listed; destination not exposed |
+| 2016-04-09 | 3 | Text link listed; destination not exposed |
+| 2016-04-11 | 3 | Text link listed; destination not exposed |
+| 2016-04-12 | 2 | Text link listed; destination not exposed |
+| 2016-04-18 | 2 | Text link listed; destination not exposed |
+| 2016-04-19 | 3 | Text link listed; destination not exposed |
+| 2016-04-22 | 3 | Text link listed; destination not exposed |
+| 2016-04-28 | 1 | Text link listed; destination not exposed |
+| 2016-04-28 | 2 | Text link listed; destination not exposed |
+| 2016-04-28 | 3 | Text link listed; destination not exposed |
+| 2016-04-29 | 2 | Text link listed; destination not exposed |
+
+Google Drive destination URLs exposed by link clicks:
+- 28 Mar Shift 2: https://drive.google.com/file/d/1-KRy37HohqWjQX_aiw_Dlin_rwqilSPb/view?usp=sharing
+- 28 Mar Shift 3: https://drive.google.com/file/d/1-2L6udEG7p9tMjXLXcVfu0wkfO2pAKft/view?usp=sharing
+- 29 Mar Shift 2: https://drive.google.com/file/d/1-MuvKmnvbEBWiZm28CD1IB-k_Ik8b2NA/view?usp=sharing
+- 3 Apr Shift 2 (already indexed elsewhere): https://drive.google.com/uc?export=download&id=1JhDTtXw6fg0V2wlV6gzMdZCbQnsFxbyt
+- 5 Apr Shift 1: https://drive.google.com/file/d/1-_4g9s_FCmCipd1MxV3yqd9Hh0nNfCDh/view?usp=sharing
+- 11 Apr Shift 1 (already indexed elsewhere): https://drive.google.com/uc?export=download&id=1I2RU2PvMkatpdYObBe88i9r1OOTMRZtq
+- 11 Apr Shift 2 (already indexed elsewhere): https://drive.google.com/uc?export=download&id=1cjYGlVyY2o_WAnIYm2sXC004_OPTxWPX
+- 12 Apr Shift 3 (already indexed elsewhere): https://drive.google.com/uc?export=download&id=1j5YDEcpXCIyvtY04rNsf7hC8fhYurO-B
+- 19 Apr Shift 2 (already indexed elsewhere): https://drive.google.com/uc?export=download&id=1lm31onosaAk3JxUR6vbstyUSnrZVMC7Y
+- 22 Apr Shift 2 (already indexed elsewhere): https://drive.google.com/uc?export=download&id=19ZWcBOK5RzAf4AJc4TcHMPPOYvZOJRnJ
+
+## Updated coverage interpretation
+- Original RRB Exam Portal index: 26 date/shift leads.
+- Schools360 index: 16 additional date/shift leads (including several missing dates/shifts) and 10 cross-listed direct destinations above.
+- At least 42 distinct date/shift leads now identified by union of the two page indexes; this is not proof of 42 distinct downloaded files.
+- 2016 exam cycle dates shown by Schools360: 28–31 March and 2 April–3 May 2016. It lists 3 daily shift timings, but does not publish all 71 papers in the visible index.
+- Remaining unlisted shifts must be searched across other archives, including Cosmo Classes, Embibe, and other language-specific collections. Do not claim 71/71 until the date-shift matrix is filled.
