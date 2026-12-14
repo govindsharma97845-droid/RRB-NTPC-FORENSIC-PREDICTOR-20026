@@ -38,3 +38,20 @@ PARTIALLY COMPLETE — schema and classification exist; the first shift's CSV ha
 4. Use `duplicate_group_id` only after stem-level comparison, not merely because topic labels repeat.
 5. Record language exactly as extracted; do not label English as Hindi or machine-translated text as source Hindi.
 6. Preserve diagram/formula references and mark items needing image review.
+
+## Second shift indexed extraction — 6 June 2025 Shift 1
+
+Source inspected: Viijeta full-paper page, which states 100 questions and publishes a 100-entry answer key identified as RRB's official key:
+https://viijeta.com/previous-year-question-paper/rrb/rrb-ntpc-graduate/cbt-1-6-june-2025-shift-1
+
+- Added `data/question_bank_2025_06_06_s1.csv` with 100 numbered records and the 100 option-number entries from the page's answer key.
+- 73 records have a subject/topic/subtopic label supported by the indexed paper text visible during this pass (22 Reasoning, 31 General Awareness, 20 Mathematics).
+- Remaining 27 records retain answer-key option only; their subject/topic/stem/options fields are intentionally blank rather than guessed.
+- Full question wording and four options have NOT been transcribed into this CSV. The source's full key is third-party-published and described as RRB's official key; it has not been independently verified against a candidate response sheet in this pass.
+- Paper-level distribution shown by the page: GA 40, Reasoning 32, Quantitative Aptitude 28. This is reported as source metadata, not recomputed from all 100 question rows.
+
+## Updated Phase 3 status
+- 5 June 2025 Shift 1: 100 topic/stem-label records; no full option texts; answer-key option numbers transcribed from the earlier Oswaal360 source.
+- 6 June 2025 Shift 1: 100 answer-key records; 73 topic-labelled; full question text/options still pending.
+- Neither shift has a complete Hindi transcription in the repository.
+- Phase 3 remains INCOMPLETE. A record containing only an answer-key option is not counted as a fully extracted question.
