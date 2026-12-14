@@ -120,3 +120,9 @@ The earlier notes above contain superseded intermediate counts. This section tak
 
 ### Phase 3 verdict
 INCOMPLETE. Current question-level coverage is limited to one 6 June shift (98 text questions plus two image gaps) and one 5 June shift's topic labels (100 rows, no full options). Hindi transcription, additional 2025 shifts, 2016/2020–21 question extraction, answer adjudication and cross-cycle stem duplicate analysis remain outstanding.
+## Additional 5 June source retrieval — 14 December 2026
+- 9:00 AM identity now has an independent explicit-time paper match: Edurev identifies Graduate Level I and 9:00–10:30 AM; its first five question stems/options match the Paika-Rebellion paper. Existing CSV remains topic-label-only.
+- 12:45 PM has a separate indexed 100-question page with answer options and key; 8 items are reported as figure/formula based. Direct open remains blocked.
+- 4:30 PM candidate-response PDF was opened and its text layer inspected. Metadata confirms 5 June 2025, 4:30–6:00 PM, Graduate Level I. Most question text/options are exposed, but several questions are figure-dependent or incomplete in text extraction and answer highlighting is not reliably represented in the text layer.
+- The Viijeta generic Shift 1 page is now conclusively not corroboration for the current 9:00 AM CSV because its Q1 differs from the explicitly timed Edurev/Handwritten Notes paper. Keep it quarantined.
+- No new question rows have been added yet from the 4:30 PM PDF; source inspection is not equivalent to completed structured extraction.
