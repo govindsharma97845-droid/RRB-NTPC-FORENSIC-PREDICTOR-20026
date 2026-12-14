@@ -138,3 +138,14 @@ https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05
 - A separate Prepp PDF independently confirms the exam date, time, and Graduate Level I identity and exposes question text/options for many items. The PDF text extraction has malformed layout and figure-dependent gaps; this CSV deliberately leaves stem/options blank rather than fabricating or silently normalizing them.
 - The 100-row answer-key file is an answer-key capture, NOT a full question-bank extraction. It does not count as 100 fully transcribed questions. Visual verification remains necessary for figure/formula questions and ambiguous PDF text.
 
+
+## 5 June 2025 — Shift 3 question transcription pass
+
+The Prepp candidate-response PDF was reopened and its text layer inspected directly:
+https://cdn-images.prepp.in/public/image/shift_3_aad70c83bc645c3cb2120a546c3410f3.pdf
+
+- Added full question stems and all four text-layer options for Q1, Q2, Q4, Q6–Q9, Q11–Q20 (17 questions) to the existing 100-row Shift 3 answer-key file.
+- The transcription preserves source wording while normalizing line wrapping. The source PDF's page-break joins and option layout can still be imperfect; no visual assets were reconstructed.
+- Q3, Q5 and Q10 were intentionally left blank in stem/options because the PDF text layer does not expose usable question content or options for those items. Other untranscribed rows remain pending.
+- The correct-answer option numbers remain sourced from the separate Handwritten Notes candidate-response-sheet reproduction; they are not independently adjudicated from the PDF text layer.
+- Therefore, this is 17/100 question stems/options transcribed, plus 100/100 answer-option numbers captured from a third-party source. It is not a complete paper extraction and Phase 3 remains incomplete.
