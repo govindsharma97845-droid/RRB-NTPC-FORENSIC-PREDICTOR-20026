@@ -48,3 +48,21 @@ PDF: https://rank.qmaths.in/pdfs/rrb-ntpc-graduate-2025/cbt1/sections/v1/RRB-NTP
 - Prefer Hindi complete papers; English is fallback only.
 - Record memory-based / candidate-response / reconstructed status as stated by the source.
 - Exclude 2026-dated papers from the 2025 historical dataset even if an archive page labels them “2025”.
+
+
+## Direct paper-level additions — second extraction pass
+
+### 6 June 2025 Shift 1 — airGurukul
+- Paper URL: https://www.airgurukul.com/pdf/pyp/rrb-ntpc-graduate-cbt1-2025/rrb-ntpc-graduate-cbt1-2025-06-jun-2025-shift-1.pdf
+- Search-indexed PDF identifies 6 June 2025 Shift 1, 100 questions, 100 marks, 90 minutes, +1/−1/3, and Hindi + English.
+- Indexed examples include a 2025 International Goya Award question (GA/current affairs), a right-triangle area problem (Maths/geometry), and letter-cluster odd-one-out (Reasoning/classification).
+- Status: paper-level source and sample content inspected in search extraction; full 100-question transcription and local PDF download not completed.
+
+### 5 June 2025 Shift 1 — independent cross-check
+- airGurukul paper page: https://www.airgurukul.com/library/pyp/rrb-ntpc-graduate-cbt1-2025/rrb-ntpc-graduate-cbt1-2025-05-jun-2025-shift-1
+- Oswaal360 solved PDF opened as a 2,109-line document; complete 100-question paper and printed answer key visible.
+- The answer key was cross-checked against airGurukul's indexed key: option sequence agrees for the visible full key table, including Q1–Q100 (airGurukul marks Q43 Bonus while Oswaal prints an option; preserve this source difference as a note if answer-level adjudication is later done).
+- Retrieval remains web-inspected only; no local PDF binary stored.
+
+### Archive scale
+- airGurukul's 2025 cycle index claims 47 papers, each with a free PDF and answer key, and says its complete solved eBook has Hindi and English solutions. This is an archive count, not a count of papers already extracted into this repository.
