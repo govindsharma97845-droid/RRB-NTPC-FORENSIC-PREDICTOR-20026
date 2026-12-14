@@ -46,3 +46,4 @@ INCOMPLETE. Multi-cycle, multi-shift, full-text question coverage has not been a
 - 4:30 PM: direct candidate-response PDF opened; text layer provides most question stems/options; figures and answer-key confirmation remain incomplete. No structured CSV committed yet.
 - The generic Viijeta “Shift 1” paper remains quarantined; it is not the same 9:00 AM paper.
 - Phase 3 remains INCOMPLETE; source retrieval progress does not equal question-bank extraction completion.
+- 5 Jun 2025 4:30 PM Shift 3: added 100 answer-key option records from time-specific candidate-response-sheet reproduction; stem/options left blank in this answer-key-only file. Separate Prepp PDF confirms session identity and exposes most text, but normalization and visual gaps remain.
