@@ -35,3 +35,23 @@ Do not label third-party reproduced PDFs as official papers merely because the i
 3. Cross-check question-paper contents and answer keys where possible.
 4. Mark missing shifts explicitly; do not fabricate coverage.
 5. Only after content extraction, begin subject/topic coding.
+
+
+## Second-pass archive comparison (14 Dec 2026)
+A second archive, Cosmo Classes, reports 101 paper PDFs and 49 answer-key PDFs for 2016. It explicitly warns that counts include language/source variants and are not unique shift counts, and that its collection is not a complete official archive. This is useful as a discovery index, not proof of 101 distinct papers or full shift coverage.
+- https://cosmoclasses.com/previous-year-question-papers-1/rrb-ntpc-cbt-1-previous-year-question-papers-answer-keys
+
+A separate Schools360 page gives the broad 2016 CBT-1 date pattern and shows only some March 28 shift links in the visible search extract. It is another secondary index, not an official source.
+- https://www.schools360.in/rrb-ntpc-cbt1-previous-year-question-papers/
+
+Jagran Josh independently lists a subset of dated 2016 CBT-1 papers, including March 29 Shift 3, March 30 shifts 1 and 3, March 31 Shift 2, and several April shifts. This cross-listing supports those as paper leads only; it does not establish PDF integrity or official provenance.
+- https://www.jagranjosh.com/articles/rrb-ntpc-previous-year-question-paper-cbt-1-and-cbt-2-pdf-download-1725355852-1
+
+### Current conservative count
+- Distinct date/shift pairs visible in the RRB Exam Portal English index: 26.
+- The Hindi index visibly adds further date/shift pairs, but language copies and cross-listings need deduplication before counting.
+- Cosmo's 101 PDFs cannot be treated as 101 distinct shifts.
+- No full 71-shift inventory has yet been proven.
+
+### Research integrity note
+A search-result snippet or index listing is not a substitute for inspecting the PDF itself. No question text has been extracted or coded in this pass. Do not publish topic-frequency or difficulty conclusions yet.
