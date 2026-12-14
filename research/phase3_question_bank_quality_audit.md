@@ -73,7 +73,7 @@ Current CSV quality counts after validation:
 - 100/100 question IDs.
 - 100/100 answer-key option numbers.
 - 100/100 subject labels; source distribution reconciles to General Awareness 40, Reasoning 32, Mathematics 28.
-- 80/100 topic and subtopic labels are populated; 20 remain to be classified.
+- 77/100 topic labels are populated; 23 remain to be classified.
 - 94/100 complete question stems and all four option texts transcribed.
 - Q24 and Q63 are figure-based items represented only by image placeholders in the text extract; their actual diagrams/options require image access.
 - Q53–Q56 have answer-key option numbers and subject labels but full stem/options were not recoverable from the indexed text extraction. Their stem/options remain blank.
