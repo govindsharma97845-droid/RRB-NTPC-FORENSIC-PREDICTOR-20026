@@ -43,7 +43,7 @@ INCOMPLETE. Multi-cycle, multi-shift, full-text question coverage has not been a
 ## 5 June 2025 source retrieval update
 - 9:00 AM: independently matched explicit-time Edurev paper to current CSV Q1–Q5 fingerprint; current 100-row CSV remains topic labels only.
 - 12:45 PM: full indexed 100-question source located; no structured extraction committed yet.
-- 4:30 PM: direct candidate-response PDF opened; text layer provides most question stems/options; figures and answer-key confirmation remain incomplete. No structured CSV committed yet.
+- 4:30 PM: direct candidate-response PDF opened; 17 full stems/options transcribed into the answer-key CSV; 100 third-party answer-option entries captured. Remaining stems/options and visual verification pending.
 - The generic Viijeta “Shift 1” paper remains quarantined; it is not the same 9:00 AM paper.
 - Phase 3 remains INCOMPLETE; source retrieval progress does not equal question-bank extraction completion.
-- 5 Jun 2025 4:30 PM Shift 3: added 100 answer-key option records from time-specific candidate-response-sheet reproduction; stem/options left blank in this answer-key-only file. Separate Prepp PDF confirms session identity and exposes most text, but normalization and visual gaps remain.
+- 5 Jun 2025 4:30 PM Shift 3: 100 answer-option records captured; 17 stems/options transcribed. The answer key is third-party candidate-response-sheet data, not independently verified official RRB key. 83 stems/options remain untranscribed; visual gaps remain.
