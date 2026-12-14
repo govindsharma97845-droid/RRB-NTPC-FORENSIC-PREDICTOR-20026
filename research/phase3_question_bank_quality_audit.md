@@ -96,3 +96,27 @@ The previously unrecovered Q53–Q56 were found in the indexed page text and tra
 - Q24 and Q63 are figure-based questions whose actual figure/option artwork is represented by source image placeholders only; image review remains pending.
 - The CSV has 100 data rows, all with the required 18 columns; no row-width errors.
 - 5 June Shift 1's 100 rows still contain topic labels rather than full stems/options.
+
+## Authoritative reconciliation — 14 December 2026
+The earlier notes above contain superseded intermediate counts. This section takes precedence.
+
+### 6 June 2025 dataset — latest validation
+- File: data/question_bank_2025_06_06_s1.csv.
+- 100 data rows; all have the required 18 columns.
+- 100/100 question IDs and answer-key option entries.
+- 100/100 subject labels: GA 40, Reasoning 32, Mathematics 28.
+- 80/100 topic labels.
+- 98/100 full text stems plus all four options.
+- Q24 and Q63 are figure-dependent; source artwork was not retrieved and must not be reconstructed.
+- Q53–Q56 are recovered; earlier notes claiming they are missing are obsolete.
+- Key is from a third-party page that calls it RRB official; no independent candidate-response-sheet cross-check was completed.
+
+### 5 June 2025 session identity reconciliation
+- 9:00–10:30 AM: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-0900 . Q1 asks the year of the Paika Rebellion. This matches Q1 in the existing 5 June CSV, so the CSV is provisionally mapped to 9:00 AM.
+- 12:45–2:15 PM: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-1245 . Q1 asks India's World Para Athletics Grand Prix 2025 medal total; Q2 is a marked-price desk problem. This is a separate paper.
+- 4:30–6:00 PM: https://www.handwrittennotes.store/previous-year-papers/rrb-ntpc-q100/2025-06-05-1630 . Q1 is a conditional number-symbol coding question. This is a separate paper.
+- A Viijeta page titled 5 Jun 2025 Shift 1 begins with a sphere surface-area question, conflicting with the time-specific 9:00 AM Paika Q1: https://viijeta.com/previous-year-question-paper/rrb/rrb-ntpc-graduate/cbt-1-5-june-2025-shift-1 . Quarantine it until actual session identity is established; do not use it to corroborate the current CSV.
+- Time-specific Handwritten Notes pages were search-indexed, but direct opening was blocked. They are indexed source leads, not locally downloaded PDFs or full independent inspections.
+
+### Phase 3 verdict
+INCOMPLETE. Current question-level coverage is limited to one 6 June shift (98 text questions plus two image gaps) and one 5 June shift's topic labels (100 rows, no full options). Hindi transcription, additional 2025 shifts, 2016/2020–21 question extraction, answer adjudication and cross-cycle stem duplicate analysis remain outstanding.
